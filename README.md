@@ -102,6 +102,7 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/VickZeus/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Depth-First Search
 |  |
@@ -123,4 +124,12 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
