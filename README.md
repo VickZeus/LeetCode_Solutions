@@ -94,6 +94,7 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/VickZeus/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,6 +109,7 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/VickZeus/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -132,4 +134,20 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
