@@ -95,6 +95,7 @@ If this repo helps you, consider giving it a ⭐.
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/VickZeus/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -122,6 +123,7 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/VickZeus/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -150,4 +152,12 @@ If this repo helps you, consider giving it a ⭐.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/VickZeus/LeetCode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/VickZeus/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
