@@ -1,7 +1,7 @@
 class Solution {
     public String replaceDigits(String s) {
         char ch=s.charAt(0),temp;
-        StringBuilder ans=new StringBuilder();
+        StringBuilder ans=new StringBuilder(s.length());
 
         for(int i=0;i<s.length();i++){
             temp=s.charAt(i);
